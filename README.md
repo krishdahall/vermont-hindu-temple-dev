@@ -2,6 +2,8 @@
 
 **A bilingual community website and staff portal built for the Greater Burlington area of Vermont.**
 
+[Visit the live website](https://vthindutemple.vercel.app/en)
+
 [Public experience](#public-experience) · [Staff portal](#staff--permissions) · [Local setup](#local-setup) · [Security](SECURITY.md)
 
 ![Illustrated Vermont mountains at sunset with a temple and a lit diya](public/temple-vermont-hero.png)

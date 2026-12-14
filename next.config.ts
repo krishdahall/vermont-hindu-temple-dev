@@ -11,6 +11,7 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  async redirects() { return [{ source: "/:path*", has: [{ type: "host", value: "vermont-hindu-temple-dev.vercel.app" }], destination: "https://vthindutemple.vercel.app/:path*", permanent: true }]; },
   poweredByHeader: false,
   experimental: { serverActions: { bodySizeLimit: "7mb" } },
   images: process.env.SUPABASE_URL ? {
