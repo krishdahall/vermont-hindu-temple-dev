@@ -1,0 +1,68 @@
+.staff {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  overflow-wrap: anywhere;
+}
+.staff details {
+  background: white;
+  border: 1px solid #ead6c4;
+  border-radius: 16px;
+  padding: 1.2rem;
+}
+.staff summary {
+  cursor: pointer;
+}
+.staff summary span {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  background: #f9eedf;
+  color: #732523;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+.staff small {
+  display: block;
+  color: #735d51;
+  margin-top: 0.35rem;
+}
+.staff-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 1rem;
+}
+.staff fieldset {
+  min-width: 0;
+  border: none;
+  padding: 0;
+  margin: 1.2rem 0 0;
+}
+.staff legend {
+  color: #861f1f;
+  font-weight: bold;
+  margin-bottom: 0.6rem;
+}
+.staff input:not([type="checkbox"]),
+.staff select {
+  display: block;
+  background: white;
+  border: 1px solid #ccaf9d;
+  border-radius: 9px;
+  width: 100%;
+  padding: 0.7rem;
+}
+.staff input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #901b1b;
+}
+.staff p,
+.staff-controls {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.staff-controls {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
